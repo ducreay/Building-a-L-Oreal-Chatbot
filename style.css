@@ -24,6 +24,25 @@ body {
   padding-top: 50px;
 }
 
+.site-logo {
+  display: block;
+  width: fit-content;
+  margin: 0 auto 16px;
+  line-height: 0;
+}
+
+.site-logo img {
+  display: block;
+  width: 220px;
+  max-width: 70vw;
+  height: auto;
+}
+
+.site-logo:focus {
+  outline: 2px solid #000;
+  outline-offset: 4px;
+}
+
 .site-title {
   font-size: 22px;
   font-weight: 500;
@@ -100,6 +119,11 @@ body {
 
 .chat-form button:hover {
   background: #666666;
+}
+
+.chat-form button:disabled {
+  background: #666666;
+  cursor: not-allowed;
 }
 
 .chat-form button:focus {

@@ -19,13 +19,22 @@
     <div class="page-wrapper">
       <!------- Header / Branding ------->
       <header class="site-header">
+        <a
+          class="site-logo"
+          href="https://www.loreal.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Visit L'Oreal"
+        >
+          <img src="img/loreal-logo.png" alt="L'Oreal" />
+        </a>
         <h1 class="site-title">Smart Product Advisor</h1>
       </header>
 
       <!------- Chat Area ------->
       <main>
         <section class="chatbox">
-          <div id="chatWindow" class="chat-window">
+          <div id="chatWindow" class="chat-window" role="log" aria-live="polite">
             <!-- messages will be appended here via JS -->
           </div>
 
@@ -49,12 +58,11 @@
 
       <!------- Footer Links ------->
       <footer class="site-footer">
-        <p>&copy; 2025 Company Name. All rights reserved.</p>
+        <p>&copy; 2025 L'Oreal. All rights reserved.</p>
         <nav>
-          <!-- These URLs are placeholders -->
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Use</a>
-          <a href="#">Contact</a>
+          <a href="https://www.loreal.com/en/privacy-policy/global-privacy-policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+          <a href="https://www.loreal.com/en/term-of-use/" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+          <a href="https://www.lorealparisusa.com/contact-us" target="_blank" rel="noopener noreferrer">Contact</a>
         </nav>
       </footer>
     </div>
