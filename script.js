@@ -44,7 +44,7 @@ chatForm.addEventListener("submit", async (event) => {
 
   try {
     const response = await fetch(
-      "https://building-a-l-oreal-chatbot.ducreay.workers.dev/",
+      "https://loreal-chatbot-api.ducreay.workers.dev/",
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
